@@ -37,6 +37,31 @@ It's all done on your own computer. No account, no subscription, and your voice 
 
 ---
 
+## Languages
+
+Pick as many as you like and switch between them whenever you want. Progress is kept separately for each one. Japanese and Chinese also teach you the characters, with kana and pinyin readings along the way, and Korean teaches Hangul with romanisation.
+
+| Language | Name | Language | Name |
+|---|---|---|---|
+| Japanese | 日本語 | Mandarin (Simplified) | 中文 |
+| Mandarin (Traditional) | 繁體中文 | Korean | 한국어 |
+| Spanish | Español | French | Français |
+| Italian | Italiano | Catalan | Català |
+| Portuguese (Brazil) | Português | Portuguese (Portugal) | Português |
+| German | Deutsch | Dutch | Nederlands |
+| Polish | Polski | Czech | Čeština |
+| Swedish | Svenska | Turkish | Türkçe |
+| Ukrainian | Українська | Russian | Русский |
+| Kazakh | Қазақ тілі | Georgian | ქართული |
+| Vietnamese | Tiếng Việt | English (UK) | English |
+| English (US) | English | | |
+
+<div align="center">
+<img src="screenshots/languages.png" alt="Picking your languages" width="560">
+</div>
+
+---
+
 ## Features
 
 **Say it to keep it**
@@ -151,31 +176,6 @@ Export your progress to a zip to back it up or move it to another computer, and 
 
 <div align="center">
 <img src="screenshots/save.png" alt="Saving and moving your progress" width="560">
-</div>
-
----
-
-## Languages
-
-Pick as many as you like and switch between them whenever you want. Progress is kept separately for each one. Japanese and Chinese also teach you the characters, with kana and pinyin readings along the way, and Korean teaches Hangul with romanisation.
-
-| Language | Name | Language | Name |
-|---|---|---|---|
-| Japanese | 日本語 | Mandarin (Simplified) | 中文 |
-| Mandarin (Traditional) | 繁體中文 | Korean | 한국어 |
-| Spanish | Español | French | Français |
-| Italian | Italiano | Catalan | Català |
-| Portuguese (Brazil) | Português | Portuguese (Portugal) | Português |
-| German | Deutsch | Dutch | Nederlands |
-| Polish | Polski | Czech | Čeština |
-| Swedish | Svenska | Turkish | Türkçe |
-| Ukrainian | Українська | Russian | Русский |
-| Kazakh | Қазақ тілі | Georgian | ქართული |
-| Vietnamese | Tiếng Việt | English (UK) | English |
-| English (US) | English | | |
-
-<div align="center">
-<img src="screenshots/languages.png" alt="Picking your languages" width="560">
 </div>
 
 ---
